@@ -1,5 +1,5 @@
 ## Preliminary Tasks
-- [ ] Create ER Diagram
+- [Y] Create ER Diagram
 - [ ] Create Flow for the Web Application
 - [ ] Think of a cool app name
 
